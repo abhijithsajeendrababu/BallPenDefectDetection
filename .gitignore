@@ -10,3 +10,4 @@ data/raw/
 data/live_sample/
 artifacts/
 mlruns/
+.venv311/
